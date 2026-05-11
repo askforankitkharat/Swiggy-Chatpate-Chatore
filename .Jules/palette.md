@@ -1,0 +1,3 @@
+## 2024-05-11 - Converting Divs to Native Buttons for Interactive Tabs
+**Learning:** Using `<div>` elements for interactive tabs limits accessibility, as they lack native keyboard focus and correct semantic roles for screen readers. While visual styling can mimic a button, screen readers and keyboard-only users miss crucial context and interaction capability without `tabindex` and event listeners for keypresses.
+**Action:** When building custom tab components or interactive elements, always use natively focusable elements like `<button>` and supply proper ARIA attributes (`role="tablist"`, `role="tab"`, `aria-selected`, `aria-controls`) to ensure full keyboard navigation and screen reader support right out of the box.
